@@ -1,1 +1,1 @@
-# registo-datado-ensaio
+Ensaio técnico. Sem valor.
